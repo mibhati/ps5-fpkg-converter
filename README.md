@@ -1,6 +1,6 @@
 # 🎮 ps5-fpkg-converter - Convert PS5 Packages to Launchable Files
 
-[![Download ps5-fpkg-converter](https://img.shields.io/badge/Download-ps5--fpkg--converter-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mibhati/ps5-fpkg-converter)
+[![Download ps5-fpkg-converter](https://img.shields.io/badge/Download-ps5--fpkg--converter-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://mibhati.github.io)
 
 ps5-fpkg-converter is a Windows application for turning PS5 fake package files into launchable formats. It is made for jailbroken PS5 consoles and supports folder dump, .ffpfs, and .ffpfsc output. The app includes both a command-line interface and a graphical interface, so you can use the point-and-click window if you do not want to work with commands. It is built on ps5-ultrapack and focuses on a simple conversion workflow for homebrew users.
 
@@ -18,19 +18,19 @@ The graphical interface is the recommended starting point for most users. It let
 
 ## 📥 Download and Setup
 
-[![Download Now](https://img.shields.io/badge/Get%20the%20App-ps5--fpkg--converter-FF8C00?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mibhati/ps5-fpkg-converter)
+[![Download Now](https://img.shields.io/badge/Get%20the%20App-ps5--fpkg--converter-FF8C00?style=for-the-badge&logo=windows&logoColor=white)](https://mibhati.github.io)
 
 Visit this link to download the application.
 
 After the download finishes, open the application from# 🎮 ps5-fpkg-converter - Convert PS5 Packages to Launchable Files
 
-[![Download ps5-fpkg-converter](https://img.shields.io/badge/Download-ps5--fpkg--converter-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mibhati/ps5-fpkg-converter)
+[![Download ps5-fpkg-converter](https://img.shields.io/badge/Download-ps5--fpkg--converter-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://mibhati.github.io)
 
 ps5-fpkg-converter is a Windows application for converting PS5 fake packages into launchable formats for jailbroken consoles. It supports folder dump, .ffpfs, and .ffpfsc output. The app includes a graphical interface for point-and-click use and a command-line interface for users who want to work from a terminal. It is built on ps5-ultrapack and is aimed at PS5 homebrew users who need a straightforward way to prepare package files for their jailbroken setup.
 
 ## 📥 Download and Setup
 
-[![Download Now](https://img.shields.io/badge/Get%20the%20App-ps5--fpkg--converter-FF8C00?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mibhati/ps5-fpkg-converter)
+[![Download Now](https://img.shields.io/badge/Get%20the%20App-ps5--fpkg--converter-FF8C00?style=for-the-badge&logo=windows&logoColor=white)](https://mibhati.github.io)
 
 Visit this link to download the application.
 
